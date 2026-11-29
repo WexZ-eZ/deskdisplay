@@ -1,3 +1,6 @@
+<img width="1200" height="900" alt="music" src="https://github.com/user-attachments/assets/e7cc7ea9-d0bd-469f-b525-8d12b11b2568" />
+<img width="1200" height="900" alt="clock" src="https://github.com/user-attachments/assets/ee326613-37bc-4ac4-961f-970f5c2edd41" />
+<img width="1200" height="899" alt="animations" src="https://github.com/user-attachments/assets/7fe445fb-0a08-4c69-b32b-269d02b32b60" />
 [README.md](https://github.com/user-attachments/files/35572028/README.md)
 # Desk Display
 
