@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35571088/README.md)
+[README.md](https://github.com/user-attachments/files/35572028/README.md)
 # Desk Display
 
 **A little screen. A space that's yours.**
@@ -6,7 +6,16 @@ A pocket-size touch display for your desk (ESP32, 320 × 240) and **Desk Display
 
 > 🇹🇭 สรุปภาษาไทยอยู่ท้ายหน้านี้ / Thai summary at the bottom.
 
-<!-- Add screenshots here, e.g. ![My Display](docs/screenshots/my-display.png) -->
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/clock.jpg" width="380"><br><sub>Clock</sub></td>
+    <td align="center"><img src="docs/screenshots/animations.jpg" width="380"><br><sub>Animations</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/shortcuts.jpg" width="380"><br><sub>Shortcuts</sub></td>
+    <td align="center"><img src="docs/screenshots/music.jpg" width="380"><br><sub>Music</sub></td>
+  </tr>
+</table>
 
 ---
 
@@ -108,7 +117,7 @@ Flash the firmware over USB: open `firmware/` in VS Code with PlatformIO and pre
 3. Upload **all three files to the same GitHub Release** (or answer `y` if the script offers to do it with the GitHub CLI).
    Do not rebuild afterwards – the checksums would no longer match.
 
-The app reads `xxxxxxxxxxxxxxxx`.
+The app reads `https://github.com/WexZ-eZ/deskdisplay/releases/latest/download/latest.json`.
 
 ---
 
