@@ -108,7 +108,7 @@ Flash the firmware over USB: open `firmware/` in VS Code with PlatformIO and pre
 3. Upload **all three files to the same GitHub Release** (or answer `y` if the script offers to do it with the GitHub CLI).
    Do not rebuild afterwards – the checksums would no longer match.
 
-The app reads `https://github.com/WexZ-eZ/deskdisplay/releases/latest/download/latest.json`.
+The app reads `xxxxxxxxxxxxxxxx`.
 
 ---
 
