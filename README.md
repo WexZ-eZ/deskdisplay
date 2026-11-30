@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/35620463/README.1.md)
+[README.md](https://github.com/user-attachments/files/35620463/README.md)
 # Desk Display
 
 **A little screen. A space that's yours.**
@@ -96,35 +96,6 @@ From then on the app tells you when a new version is available (**Updates**).
 - **No weather under the clock** – the PC app fetches it, so Desk Display Studio must be running (tray icon) and the PC online. Check that you picked a city in **Settings → Weather location**, and that the display firmware is v3.3.7 or newer.
 - **No time on the clock ("Waiting for time...")** – the display needs Wi-Fi and internet once to get the time.
 - **An update says the file is damaged (checksum)** – the files in the release do not match `latest.json`. Re-create the release with `make_release.bat` and upload all three files again.
-
----
-
-## Build from source
-
-Needs: **Python 3.11+**, **Inno Setup 6** (installer), **PlatformIO** (firmware).
-
-```text
-ddstudio/        the Windows app (Python + PySide6)
-firmware/        the display firmware (PlatformIO, Arduino framework)
-installer/       Inno Setup script
-tools/           release helpers
-build.bat        builds the app and its installer  -> dist\
-make_release.bat builds app + firmware and creates the release files -> release\
-run_dev.bat      run the app from source
-```
-
-Run the app from source: `run_dev.bat`
-Flash the firmware over USB: open `firmware/` in VS Code with PlatformIO and press **Upload**.
-
-### Publishing a release
-
-1. Change `APP_VERSION` in `ddstudio/version.py` and `FW_VERSION` in `firmware/src/main.cpp`.
-2. Run `make_release.bat`. It builds both, checks the firmware really contains that version, and writes `release\` with:
-   `DeskDisplayStudio-Setup-<version>.exe`, `firmware.bin`, `latest.json` (with SHA-256 checksums).
-3. Upload **all three files to the same GitHub Release** (or answer `y` if the script offers to do it with the GitHub CLI).
-   Do not rebuild afterwards – the checksums would no longer match.
-
-The app reads `https://github.com/WexZ-eZ/deskdisplay/releases/latest/download/latest.json`.
 
 ---
 
