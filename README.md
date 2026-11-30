@@ -1,4 +1,4 @@
-[Uploading README.md…]()
+[README.md](https://github.com/user-attachments/files/35620425/README.md)
 # Desk Display
 
 **A little screen. A space that's yours.**
@@ -17,6 +17,11 @@ A pocket-size touch display for your desk (ESP32, 320 × 240) and **Desk Display
   </tr>
 </table>
 
+<p align="center">
+  <img src="docs/screenshots/studio-my-display.png" width="860" alt="Desk Display Studio - My Display"><br>
+  <sub>Desk Display Studio (Windows): live preview of the display, brightness, and switches for every page</sub>
+</p>
+
 ---
 
 ## What it does
@@ -24,6 +29,7 @@ A pocket-size touch display for your desk (ESP32, 320 × 240) and **Desk Display
 **On the display**
 
 - 🕒 **Clock** – big time and date from the internet, 12/24-hour, time zone you choose, optional seconds bar
+- 🌦️ **Weather on the clock** – temperature and chance of rain under the time (pick your city in Settings; fetched by the PC app from the free Open-Meteo service)
 - 🎞️ **Animations** – play your own GIFs, swipe up/down to change picture
 - ⌨️ **Shortcuts** – touch a button to open an app, a website or a Steam game on your PC (icon + name, up to 12 buttons)
 - 🎵 **Music** – cover art, title, artist and progress of what is playing on your PC
@@ -87,6 +93,7 @@ From then on the app tells you when a new version is available (**Updates**).
 
 - **The screen dims or flickers, or the board seems to restart** – almost always weak USB power. Use a short, thick cable and a phone charger (5 V / 2 A) or a USB port on the back of the PC. Thin or long cables drop the voltage when Wi-Fi transmits.
 - **Some Settings are greyed out** – the display firmware is older than the app. Update it from **Updates** (look at the `Display v…` line, bottom-left).
+- **No weather under the clock** – the PC app fetches it, so Desk Display Studio must be running (tray icon) and the PC online. Check that you picked a city in **Settings → Weather location**, and that the display firmware is v3.3.7 or newer.
 - **No time on the clock ("Waiting for time...")** – the display needs Wi-Fi and internet once to get the time.
 - **An update says the file is damaged (checksum)** – the files in the release do not match `latest.json`. Re-create the release with `make_release.bat` and upload all three files again.
 
